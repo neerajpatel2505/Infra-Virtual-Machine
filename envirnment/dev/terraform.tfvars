@@ -33,3 +33,5 @@ linux_virtual_machines = {
     subnet_key          = "subnet1"
   }
 }
+
+linux_vm_admin_password = "azure@486889"
